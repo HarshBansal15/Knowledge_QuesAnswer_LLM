@@ -26,7 +26,7 @@ def ask():
             return jsonify({'answer': entry['answer'], 'status': 'success'})
 
     # Fuzzy matching (suggest closest match if similarity > threshold)
-    threshold = 70
+    threshold = 40
     best_match = None
     best_score = 0
 
